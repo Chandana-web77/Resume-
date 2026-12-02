@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Chandana M — MBA Candidate & Sales Trainee (Field Marketing) Aspirant Résumé">
+<title>Chandana M | Résumé</title>
+<style>
+  :root {
+    --primary: #17365d;
+    --primary-light: #edf2f8;
+    --text-main: #253247;
+    --text-muted: #5d6878;
+    --border: #d8e0ea;
+    --bg-page: #eef2f6;
+    --bg-card: #ffffff;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15.5px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 880px;
+    margin: 32px auto;
+    background: var(--bg-card);
+    padding: 44px 52px;
+    border-radius: 6px;
+    box-shadow: 0 8px 28px rgba(23, 54, 93, 0.09);
+  }
+
+  .top-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 16px;
+  }
+
+  .print-btn {
+    background-color: var(--primary);
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 9px 16px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+
+  .print-btn:hover {
+    background-color: #102642;
+  }
+
+  header {
+    text-align: center;
+    border-bottom: 2px solid var(--primary);
+    padding-bottom: 20px;
+    margin-bottom: 24px;
+  }
+
+  h1 {
+    color: var(--primary);
+    font-size: 2.15rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+
+  .subtitle {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+
+  .contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    font-size: 0.92rem;
+  }
+
+  .contact-links a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+    word-break: break-word;
+  }
+
+  .contact-links a:hover {
+    text-decoration: underline;
+  }
+
+  section {
+    margin-bottom: 22px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  h2 {
+    color: var(--primary);
+    font-size: 1.02rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 5px;
+    margin-bottom: 12px;
+  }
+
+  p {
+    margin-bottom: 8px;
+  }
+
+  ul {
+    padding-left: 20px;
+    margin-top: 6px;
+  }
+
+  li {
+    margin-bottom: 5px;
+  }
+
+  .clean-list {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  .clean-list li {
+    margin-bottom: 6px;
+  }
+
+  .exp-item {
+    margin-bottom: 14px;
+  }
+
+  .exp-item:last-child {
+    margin-bottom: 0;
+  }
+
+  .exp-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 4px 12px;
+    margin-bottom: 4px;
+  }
+
+  .exp-role {
+    font-weight: 700;
+    color: var(--text-main);
+  }
+
+  .exp-meta {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    font-style: italic;
+  }
+
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.93rem;
+  }
+
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    background-color: var(--primary-light);
+    color: var(--primary);
+    font-weight: 700;
+  }
+
+  @media (max-width: 640px) {
+    .container {
+      margin: 0;
+      padding: 24px 18px;
+      border-radius: 0;
+      box-shadow: none;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+    }
+
+    .contact-links {
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    th, td {
+      padding: 6px 8px;
+      font-size: 0.85rem;
+    }
+  }
+
+  @media print {
+    body {
+      background: #ffffff;
+      font-size: 10pt;
+      line-height: 1.45;
+    }
+
+    .container {
+      max-width: none;
+      margin: 0;
+      padding: 0;
+      box-shadow: none;
+    }
+
+    .top-actions {
+      display: none;
+    }
+
+    header {
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+    }
+
+    section {
+      margin-bottom: 16px;
+      break-inside: avoid;
+    }
+
+    h2 {
+      break-after: avoid;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+  }
+</style>
+</head>
+<body>
+  <main class="container">
+    <div class="top-actions">
+      <button type="button" class="print-btn" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+
+    <header>
+      <h1>CHANDANA M</h1>
+      <div class="subtitle">Sales Trainee (Field Marketing) Aspirant</div>
+      <div class="contact-links">
+        <a href="mailto:chandanam876@gmail.com">chandanam876@gmail.com</a>
+        <a href="https://linkedin.com/in/chandana%20m" target="_blank" rel="noopener noreferrer">linkedin.com/in/chandana m</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p>MBA candidate with a Finance foundation and practical exposure to marketing, seeking a Sales Trainee (Field Marketing) role to support dealer engagement, market development and brand-building initiatives. Brings field experience in studying distribution networks and retail positioning at Hero MotoCorp, plus analytical and communication skills for dealer coordination.</p>
+    </section>
+
+    <section>
+      <h2>Core Competencies &amp; Technical Skills</h2>
+      <ul>
+        <li>Field exposure to dealer and retail networks during a Hero MotoCorp internship, including 2 months of field experience, supporting assessment of dealer potential and improving counter share.</li>
+        <li>Finance background (B.Com, 8.34 CGPA; MBA in progress) supporting industry analysis, budgeting inputs and credit norm monitoring, backed by Tally, SAP and GST knowledge.</li>
+        <li>Experienced in working with teams and communities through a 4-member internship team and two NSS village camps, supporting dealer meetings and coordination.</li>
+        <li>Skilled in compiling data in Excel and presenting it in reports and PowerPoint for territory profiling and reporting.</li>
+      </ul>
+      <ul class="clean-list" style="margin-top: 10px;">
+        <li><strong>Marketing-Related Skills:</strong> Market and distribution study, retail positioning, customer outreach, brand management.</li>
+        <li><strong>Sales-Related Skills:</strong> Dealer assessment, counter share improvement, territory profiling, sales reporting.</li>
+        <li><strong>Tools &amp; Systems:</strong> Advanced MS Word, Excel and PowerPoint; Advanced Tally; SAP; GST.</li>
+        <li><strong>Soft Skills:</strong> Critical Thinking, Time Management, Group Leadership, Effective Communication, Dealer/Customer Interaction.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Work Experience &amp; Internships</h2>
+      <div class="exp-item">
+        <div class="exp-header">
+          <span class="exp-role">Project Intern, Hero MotoCorp</span>
+          <span class="exp-meta">Team of 4 | Duration: 2–3 months (2 months field experience)</span>
+        </div>
+        <ul>
+          <li>Evaluated market distribution networks, retail positioning and customer outreach approaches, relevant to dealer assessment.</li>
+          <li>Studied manufacturing processes, production cycles and supply chain logistics.</li>
+        </ul>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-header">
+          <span class="exp-role">Intern, Aradhana Orthopedic Hospital</span>
+        </div>
+        <ul>
+          <li>Conducted research on the hospital's management structure and day-to-day organisational operations.</li>
+          <li>Studied how Human Resource Management (HRM) processes are managed.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Course</th>
+              <th>Institution</th>
+              <th>University / Board</th>
+              <th>Year</th>
+              <th>Result</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>MBA</td>
+              <td>JNNCE, Shivamogga</td>
+              <td>VTU</td>
+              <td>2026–27</td>
+              <td>Pursuing</td>
+            </tr>
+            <tr>
+              <td>B.Com</td>
+              <td>G.F.G.C, Holehonnuru</td>
+              <td>Kuvempu University</td>
+              <td>2024</td>
+              <td>8.34 CGPA</td>
+            </tr>
+            <tr>
+              <td>PUC</td>
+              <td>Sanchhi Honnamma Girls PU College</td>
+              <td>PU Board</td>
+              <td>2021</td>
+              <td>76.4%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications &amp; Achievements</h2>
+      <ul>
+        <li>NPTEL course in Soft Skills (Jan–Mar 2026), scored 55%.</li>
+        <li>NPTEL course in Brand Management (Jul–Sep 2026), scored 76%.</li>
+        <li>Completed 2 intensive village camps under the National Service Scheme (NSS), building community engagement and organizational skills.</li>
+        <li>Certified graduate of a professional development program by the Naandi Foundation in partnership with Mahindra.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Additional Information</h2>
+      <p><strong>Languages Known:</strong> Kannada (native), English (fluent), Telugu (basic)</p>
+    </section>
+  </main>
+</body>
+</html>
